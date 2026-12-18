@@ -8,8 +8,10 @@ I build web and mobile products with Next.js and React Native, and use AI coding
 
 ## Selected work
 
-- **[Toli: an Android app for making local plans](https://salehahmed.cv/work/toli).** I co-built Toli, from finding nearby plans to handling what happens when several people try to book the last seat.
-- **[Tottenham Wheels: vehicle fitment and checkout](https://salehahmed.cv/work/tottenham-wheels).** I built the Next.js storefront, vehicle-fit search, workshop bookings, and the tools staff use to manage checkout and stock.
+- **[Toli: an Android app for making local plans](https://salehahmed.cv/work/toli).** I co-built Toli, from finding nearby plans to handling what happens when several people try to book the last seat. [Toli on Google Play](https://play.google.com/store/apps/details?id=app.toli.mobile)
+- **[Tottenham Wheels: vehicle fitment and checkout](https://salehahmed.cv/work/tottenham-wheels).** I built the Next.js storefront, vehicle-fit search, workshop bookings, and the tools staff use to manage checkout and stock. [Visit Tottenham Wheels](https://tottenhamwheels.com/)
+- **[Zaroba: a resale marketplace with escrow](https://salehahmed.cv/work/zaroba).** I built the React Native app, the admin tools, and the Paystack escrow flow. [Zaroba on Google Play](https://play.google.com/store/apps/details?id=com.brussellakeparagon.zaroba)
+- **[Zovah: a marketplace for booking local services](https://salehahmed.cv/work/zovah-now).** I built the booking and Stripe Connect payment flow for beauty and events services. [Zovah on Google Play](https://play.google.com/store/apps/details?id=com.zovah.serviceapp.dev)
 - **[Fixing a six-second LCP](https://salehahmed.cv/blog/fixing-a-6-second-lcp).** I traced a slow portfolio load to its hero animation. The fix brought median LCP down from about 6 seconds to 1.3 seconds in a throttled Chromium test.
 
 ## Languages & tools

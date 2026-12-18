@@ -3,7 +3,7 @@
 
 
 
-- 👨‍💻 Portfolio, case studies and writing: [salehahmed.vercel.app](https://salehahmed.cv/)
+- 👨‍💻 Portfolio, case studies and writing: [salehahmed.cv](https://salehahmed.cv/)
 
 - 💬 Ask me about **react, JavaScript**
 
